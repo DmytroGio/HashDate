@@ -1,0 +1,12 @@
+build/
+*.user
+*.exe
+*.o
+*.obj
+*.dll
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+.vscode/
+.idea/
